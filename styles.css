@@ -1,0 +1,49 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: rgb(230, 216, 192);
+    height: 1300px;
+}
+
+h1 {
+    font-family: Roboto;
+    font-size: 70px;
+    font-weight: 500;
+    color: #3a2707;
+}
+
+#card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    height: 50rem;
+    width: 50rem;
+    background-color: rgb(188, 163, 130);
+    border-radius: 10px;
+}
+
+
+#contenedor-img {
+    display: flex;      /* centra la imagen */
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgb(47, 38, 24);
+    height: 80%;
+    width: 80%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+#siguiente {
+    border-radius: 10px;
+    height: 2rem;
+    width: 8rem;
+    background-color: #3a2707;
+    color:rgb(188, 163, 130);
+}
